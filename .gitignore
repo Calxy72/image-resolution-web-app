@@ -1,0 +1,23 @@
+# folder
+.vscode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# file type
+*.svg
+*.pyc
+*.pth
+*.t7
+*.caffemodel
+*.mat
+*.npy
+
+models/
+*.md
+figures/
+LR/
+results/
+temp/
+
